@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple To-Do List</title>
+    <title>To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
         <header class="header">
-            <h1>📝 Simple To-Do List</h1>
+            <h1>📝To-Do List</h1>
             <p>Stay organized and get things done</p>
         </header>
 
@@ -25,90 +28,14 @@
                     autocomplete="off"
                 >
                 <button class="add-btn" id="addBtn" disabled>
-                    Add Task
+                    +
                 </button>
-            </div>
-
-            <!-- Task details section -->
-            <div class="task-details-section" id="taskDetailsSection">
-                <div class="details-row"
-                    <div class="detail-group">
-                        <label for="taskPriority">Priority:</label>
-                        <select id="taskPriority" class="priority-select">
-                            <option value="low">Low</option>
-                            <option value="medium" selected>Medium</option>
-                            <option value="high">High</option>
-                        </select>
-                    </div>
-                    <div class="detail-group">
-                        <label for="taskDueDate">Due Date:</label>
-                        <input type="date" id="taskDueDate" class="date-input">
-                    </div>
-                </div>
-                <div class="detail-group full-width">
-                    <label for="taskDescription">Description (optional):</label>
-                    <textarea 
-                        id="taskDescription" 
-                        class="description-input" 
-                        placeholder="Add more details about this task..."
-                        maxlength="500"
-                        rows="3"
-                    ></textarea>
-                </div>
-            </div>
-
-            <!-- Filter and controls section -->
-            <div class="controls-section">
-                <div class="filter-group">
-                    <label for="priorityFilter">Filter by Priority:</label>
-                    <select id="priorityFilter" class="filter-select">
-                        <option value="all">All Priorities</option>
-                        <option value="high">High</option>
-                        <option value="medium">Medium</option>
-                        <option value="low">Low</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="statusFilter">Filter by Status:</label>
-                    <select id="statusFilter" class="filter-select">
-                        <option value="all">All Tasks</option>
-                        <option value="pending">Pending</option>
-                        <option value="completed">Completed</option>
-                        <option value="overdue">Overdue</option>
-                    </select>
-                </div>
-                <div class="filter-group">
-                    <label for="sortBy">Sort by:</label>
-                    <select id="sortBy" class="filter-select">
-                        <option value="created">Created Date</option>
-                        <option value="due">Due Date</option>
-                        <option value="priority">Priority</option>
-                        <option value="alphabetical">Alphabetical</option>
-                    </select>
-                </div>
-            </div>
-
-            <!-- Bulk operations section -->
-            <div class="bulk-operations" id="bulkOperations" style="display: none;">
-                <div class="bulk-info">
-                    <span id="selectedCount">0 tasks selected</span>
-                </div>
-                <div class="bulk-actions">
-                    <button class="bulk-btn" id="selectAllBtn">Select All</button>
-                    <button class="bulk-btn" id="markCompleteBtn">Mark Complete</button>
-                    <button class="bulk-btn" id="markPendingBtn">Mark Pending</button>
-                    <button class="bulk-btn danger" id="deleteSelectedBtn">Delete Selected</button>
-                </div>
             </div>
 
             <!-- Stats section -->
             <div class="stats">
                 <div class="task-count" id="taskCount">
                     0 tasks remaining
-                </div>
-                <div class="stats-details" id="statsDetails">
-                    <span id="highPriorityCount">0 high priority</span>
-                    <span id="overdueCount">0 overdue</span>
                 </div>
                 <button class="clear-completed" id="clearCompleted" disabled>
                     Clear Completed
